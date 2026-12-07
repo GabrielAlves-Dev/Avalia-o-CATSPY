@@ -1,0 +1,29 @@
+projeto,repositorio,dominio,commit_fixado
+apm,https://github.com/microsoft/apm,Inteligência Artificial,280b8a7b115b7a0c9b232467c376480c7cfde04e
+boltons,https://github.com/mahmoud/boltons,Propósito Geral,4e5faa3d7e4008d89e0d8bf1ea87b6d9a061a16d
+book-to-skill,https://github.com/virgiliojr94/book-to-skill,Inteligência Artificial,e180fc46365e8c1aab0120778cc8a40b9515324b
+camelot,https://github.com/camelot-dev/camelot,Dados,b300e9e31a01ec3bb00580245a208634b9f9aefb
+code-review-graph,https://github.com/tirth8205/code-review-graph,Inteligência Artificial,6b12d11625cbec3b6773e076cb3d136464fa90e5
+dask,https://github.com/dask/dask,Dados,6ce3740fa79bfa051ecc74c3641f8c6a46dfdc30
+datasette,https://github.com/simonw/datasette,Dados,cf113a59850862125b86ce1a58c117aa21341e07
+graphify,https://github.com/Graphify-Labs/graphify,Inteligência Artificial,5c7b84792f453582676548185aaec3824d51dfe2
+Guardrails,https://github.com/NVIDIA-NeMo/Guardrails,Inteligência Artificial,fe6a9c01184695a6b84c02fd2efe6dd3a607575c
+hate_crack,https://github.com/trustedsec/hate_crack,Propósito Geral,fefe2abd9ce8de8880b471c6ad68166177ec2310
+hermes-agent,https://github.com/NousResearch/hermes-agent,Inteligência Artificial,80cf5183f8ed812e8814b244e3ea6e72661d228a
+holidays,https://github.com/vacanza/holidays,Propósito Geral,17e8cc80cf20f9b766b74978a40939c5597cdd2c
+invisible_playwright_mcp,https://github.com/feder-cr/invisible_playwright_mcp,Inteligência Artificial,b54f0a401421f057e78d410533354fbf402b1580
+jarvis,https://github.com/isair/jarvis,Inteligência Artificial,94c54491eba58d63c44f044695d12c61224e45a0
+kaggle-cli,https://github.com/Kaggle/kaggle-cli,Dados,51b64b0fba360f97298178893010fe02c8da0519
+last30days-skill,https://github.com/mvanhorn/last30days-skill,Inteligência Artificial,827a3b58a0fa6204d629efdb20b8bb0d12251966
+LightRAG,https://github.com/HKUDS/LightRAG,Inteligência Artificial,453dce83d6d0354a06e46c8d4029a0895c4e054b
+MoneyPrinterTurbo,https://github.com/harry0703/MoneyPrinterTurbo,Inteligência Artificial,68eb5a68b93cfe338198b3dfb151f6d5ec2fe4e5
+pipeshub-ai,https://github.com/pipeshub-ai/pipeshub-ai,Inteligência Artificial,93e6bd99a854071f57a8dc5b47ddc3b13f7e2e2d
+playwright-python,https://github.com/microsoft/playwright-python,Propósito Geral,3705559cf55e558c8ed097a0098cf562c4ea3b06
+pr-agent,https://github.com/The-PR-Agent/pr-agent,Inteligência Artificial,a0dc5515e39775edc4e31bea2175cbea0e9758f1
+pyecharts,https://github.com/pyecharts/pyecharts,Dados,c50da2aa877bb4ce576b15b5be3b2ad0c8aa33c6
+pytest,https://github.com/pytest-dev/pytest,Propósito Geral,2950bc2392f521fc0fd5e889a6a9857bc9d3ffe8
+qutebrowser,https://github.com/qutebrowser/qutebrowser,Propósito Geral,9f6e299812611d2d5f5b52e698b443898d90815f
+Rapid-MLX,https://github.com/raullenchai/Rapid-MLX,Inteligência Artificial,0e91c4c3202d9501835a4ea9a10814f00dca7b2f
+responder,https://github.com/kennethreitz/responder,Propósito Geral,17f67fd7be8dfb2735b335028d8e9e1025bcf1b8
+seedance-2.0,https://github.com/Emily2040/seedance-2.0,Inteligência Artificial,4668457e560eee06e95d7fcfdf441c8c0bba802e
+XlsxWriter,https://github.com/jmcnamara/XlsxWriter,Propósito Geral,5d4606d89a955226d2d0825a0f44309043ae7251

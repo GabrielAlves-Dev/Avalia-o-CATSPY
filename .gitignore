@@ -1,0 +1,15 @@
+# Dados dos participantes: nunca versionar
+correspondencia.xlsx
+conferencia*.txt
+dados_anonimizados/
+equipes/
+respostas/
+*.xlsx
+metricas_por_equipe.csv
+resultados/
+__pycache__/
+.env
+participantes.csv
+respostas_abertas.csv
+*.csv.bak
+metrics-*/
